@@ -1,0 +1,23 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/tasksFragment"
+            android:title="Tasks" />
+
+        <item
+            android:id="@+id/habitsFragment"
+            android:title="Habits" />
+
+        <item
+            android:id="@+id/remindersFragment"
+            android:title="Reminders" />
+
+        <item
+            android:id="@+id/settingsFragment"
+            android:title="Settings" />
+
+    </group>
+
+</menu>
