@@ -8,7 +8,7 @@
         android:label="Clarity"
         android:roundIcon="@mipmap/clarity_icon"
         android:supportsRtl="true"
-        android:theme="@style/Theme.ClarityExam">
+        android:theme="@style/Theme.ClarityApp">
 
         <activity
             android:name=".MainActivity"
