@@ -1,46 +1,66 @@
 [
     {
-        "merged": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_fragment_tasks.xml.flat",
-        "source": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\fragment_tasks.xml"
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\menu_menu_bottom_nav.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\menu\\menu_bottom_nav.xml"
     },
     {
-        "merged": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_fragment_reminders.xml.flat",
-        "source": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\fragment_reminders.xml"
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\mipmap_clarity_icon.png.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\mipmap\\clarity_icon.png"
     },
     {
-        "merged": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\navigation_nav_graph.xml.flat",
-        "source": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\navigation\\nav_graph.xml"
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_item_task.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\item_task.xml"
     },
     {
-        "merged": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\menu_menu_drawer.xml.flat",
-        "source": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\menu\\menu_drawer.xml"
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\menu_main_menu.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\menu\\main_menu.xml"
     },
     {
-        "merged": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\mipmap_clarity_icon.png.flat",
-        "source": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\mipmap\\clarity_icon.png"
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\activity_main.xml"
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_fragment_habits.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\fragment_habits.xml"
     },
     {
-        "merged": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\menu_menu_bottom_nav.xml.flat",
-        "source": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\menu\\menu_bottom_nav.xml"
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_nav_header.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\nav_header.xml"
     },
     {
-        "merged": "com.clarity.app-merged_res-45:/layout_activity_main.xml.flat",
-        "source": "com.clarity.app-main-47:/layout/activity_main.xml"
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\navigation\\nav_graph.xml"
     },
     {
-        "merged": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_fragment_settings.xml.flat",
-        "source": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\fragment_settings.xml"
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_fragment_reminders.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\fragment_reminders.xml"
     },
     {
-        "merged": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_fragment_habits.xml.flat",
-        "source": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\fragment_habits.xml"
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_fragment_tasks.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\fragment_tasks.xml"
     },
     {
-        "merged": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_nav_header.xml.flat",
-        "source": "C:\\Users\\Maksim\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\nav_header.xml"
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\drawable_outline_add_24.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\drawable\\outline_add_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\layout_fragment_settings.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\menu_menu_drawer.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\menu\\menu_drawer.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\drawable_baseline_search_24.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\drawable\\baseline_search_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-merged_res-45:\\menu_menu_task_topbar.xml.flat",
+        "source": "C:\\Users\\Bruker\\.gradle\\daemon\\9.0-milestone-1\\com.clarity.app-main-47:\\menu\\menu_task_topbar.xml"
+    },
+    {
+        "merged": "com.clarity.app-merged_res-45:/layout_fragment_tasks.xml.flat",
+        "source": "com.clarity.app-main-47:/layout/fragment_tasks.xml"
     }
 ]

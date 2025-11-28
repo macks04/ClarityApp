@@ -24,7 +24,7 @@
         android:roundIcon="@mipmap/clarity_icon"
         android:supportsRtl="true"
         android:testOnly="true"
-        android:theme="@style/Theme.ClarityExam" >
+        android:theme="@style/Theme.ClarityApp" >
         <activity
             android:name="com.clarity.app.MainActivity"
             android:exported="true" >

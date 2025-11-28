@@ -1,0 +1,15 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# Gradle / build output
+/.gradle/
+/build/
+/app/build/
+
+# Local configuration
+local.properties
+*.iml
+
+# IDE stuff
+.idea/

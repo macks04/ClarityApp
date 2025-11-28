@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    - Declares the application
+    - Registers the launcher activity
+    - Sets app icon + label + theme
+-->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.clarity.app">
 
@@ -8,11 +13,22 @@
         android:label="Clarity"
         android:roundIcon="@mipmap/clarity_icon"
         android:supportsRtl="true"
-        android:theme="@style/Theme.ClarityExam">
+        android:theme="@style/Theme.ClarityApp">
+
+        <!--
+        MainActivity
+        - Hosts the fragments through the BottomNavigationView
+        - Launcher activity (first screen on startup)
+        -->
 
         <activity
             android:name=".MainActivity"
             android:exported="true">
+
+            <!--
+            Intent filters determine what activity launches on app start.
+            MAIN + LAUNCHER = home screen entry point.
+            -->
 
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

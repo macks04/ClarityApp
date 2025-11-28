@@ -24,4 +24,17 @@
         app:labelVisibilityMode="labeled"
         android:layout_marginBottom="0dp" />
 
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/taskToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primary"
+        android:title="Clarity"
+        android:titleTextColor="@color/onPrimary"
+        app:titleCentered="true"
+        app:menu="@menu/menu_task_topbar"
+        app:navigationIconTint="@color/onPrimary"
+        app:layout_scrollFlags="scroll|enterAlways"/>
+
+
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Placeholder UI for the Settings tab.
+    This screen is intentionally simple because the exam
+    only requires the Tasks feature to be fully implemented.
+-->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
+    <!-- Centered text shown when the user navigates to Settings -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
