@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Simple placeholder UI for the Habits screen.
+    This layout is intentionally minimal because the exam
+    does not require implementing Habits functionality.
+-->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:padding="24dp">
 
+    <!-- Title text shown when user navigates to the Habits tab -->
     <TextView
         android:id="@+id/textHabits"
         android:layout_width="wrap_content"

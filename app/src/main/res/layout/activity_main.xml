@@ -1,18 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+   Main activity layout for the app.
+   Contains:
+   • FragmentContainerView → Handles navigation between fragments (Tasks / Habits / Reminders / Settings)
+   • BottomNavigationView → Allows switching between tabs
+   • Top Toolbar → Global title bar for the app
+-->
+
 <androidx.coordinatorlayout.widget.CoordinatorLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <!-- NavHostFragment that shows Tasks / Habits / Reminders / Settings -->
+    <!--
+        NavHostFragment:
+        This is where all fragments are displayed.
+        Navigation Component swaps fragments inside this container.
+        Default fragment = TasksFragment.
+    -->
     <androidx.fragment.app.FragmentContainerView
         android:id="@+id/nav_host_fragment"
         android:name="androidx.navigation.fragment.NavHostFragment"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        app:defaultNavHost="true"
         app:navGraph="@navigation/nav_graph"
-        app:defaultNavHost="true" />
+        />
 
     <!-- Bottom navigation bar -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
@@ -24,6 +38,10 @@
         app:labelVisibilityMode="labeled"
         android:layout_marginBottom="0dp" />
 
+    <!--
+        Global top toolbar.
+        Displays the app name "Clarity" and the search icon (on the Tasks tab).
+    -->
     <com.google.android.material.appbar.MaterialToolbar
         android:id="@+id/taskToolbar"
         android:layout_width="match_parent"

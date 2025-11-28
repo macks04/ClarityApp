@@ -1,77 +1,86 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <com.google.android.material.appbar.MaterialToolbar
-        android:id="@+id/taskToolbar"
-        android:layout_width="match_parent"
-        android:layout_height="?attr/actionBarSize"
-        android:background="@color/primary"
-        android:title="Clarity"
-        android:titleTextColor="@color/onPrimary"
-        app:titleCentered="true"
-        app:menu="@menu/menu_task_topbar" />
-
-    <com.google.android.material.chip.ChipGroup
-        android:id="@+id/filterChipGroup"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:padding="8dp"
-        app:singleSelection="true">
-
-        <com.google.android.material.chip.Chip
-        android:id="@+id/chipAll"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="All"
-        android:checked="true"
-        app:checkedIconVisible="false"
-        app:chipBackgroundColor="@android:color/white" />
-
-
-        <com.google.android.material.chip.Chip
-            android:id="@+id/chipSchool"
-            style="@style/Widget.Material3.Chip.Filter"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="School"/>
-
-
-        <com.google.android.material.chip.Chip
-            android:id="@+id/chipImportant"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Important" />
-
-        <com.google.android.material.chip.Chip
-            android:id="@+id/chipHome"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Home" />
-
-    </com.google.android.material.chip.ChipGroup>
-
-
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/taskRecycler"
+    <!-- Main content: toolbar + filter chips + list -->
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:padding="16dp"
-        android:clipToPadding="false" />
+        android:orientation="vertical">
 
+        <!-- Top toolbar -->
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/taskToolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/primary"
+            android:title="Clarity"
+            app:titleTextColor="@color/onPrimary"
+            app:titleCentered="true"
+            app:menu="@menu/menu_task_topbar" />
+
+        <!-- Filter chips -->
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/filterChipGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="8dp"
+            app:singleSelection="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipAll"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="All"
+                android:checked="true" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSchool"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="School" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipImportant"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Important" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipHome"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <!-- Task list -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/taskRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="16dp"
+            android:clipToPadding="false" />
+    </LinearLayout>
+
+    <!-- FAB that floats over everything above -->
     <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/addTaskButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_margin="24dp"
         android:layout_gravity="end|bottom"
-        android:src="@drawable/outline_add_24"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="96dp"
+        android:src="@drawable/ic_add"
         app:tint="@android:color/white"
-        app:backgroundTint="@color/primary"/>
+        app:backgroundTint="@color/primary" />
 
-</LinearLayout>
+</FrameLayout>
+
